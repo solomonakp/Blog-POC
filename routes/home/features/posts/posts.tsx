@@ -8,7 +8,7 @@ import { getPosts } from './posts.server';
 import classes from './posts.module.css';
 
 export const Posts = async (props: PostsProps) => {
-  const { currentPage } = props;
+  const currentPage = props?.currentPage;
   const postsData = await getPosts(currentPage);
   const posts = postsData.data;
   const totalPages = postsData.pages;

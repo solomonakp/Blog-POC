@@ -25,10 +25,10 @@
         "JavaScript",
         "Typed Language"
       ],
-      "content": "{\"type\":\"doc\",\"content\":[{\"type\":\"heading\",\"attrs\":{\"textAlign\":\"left\",\"level\":1},\"content\":[{\"type\":\"text\",\"text\":\"Exploring TypeScript\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"underline\"}],\"text\":\"Discover how TypeScript enhances JavaScript development.\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"underline\"}],\"text\":\"new stuff \"}]}]}",
+      "content": "{\"type\":\"doc\",\"content\":[{\"type\":\"heading\",\"attrs\":{\"textAlign\":\"left\",\"level\":1},\"content\":[{\"type\":\"text\",\"text\":\"Exploring TypeScript\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"underline\"}],\"text\":\"Discover how TypeScript enhances JavaScript development.\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"underline\"}],\"text\":\"new stuff \"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"italic\"}],\"text\":\"Ading some new stuff\"}]},{\"type\":\"blockquote\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"text\":\"Check me out adding content \"}]}]}]}",
       "createdAt": "2024-06-30T13:45:12.057Z",
       "imgUrl": "https://picsum.photos/id/1020/800/720",
-      "upDatedAt": "2024-10-11T16:33:59.552Z"
+      "upDatedAt": "2025-02-06T17:49:55.389Z"
     },
     {
       "id": "d9j1k2l3-g456-7890-1234-e901f23g7890",
@@ -59,18 +59,6 @@
       "createdAt": "2024-04-20T11:25:30.057Z",
       "imgUrl": "https://picsum.photos/id/1030/800/720",
       "upDatedAt": "2024-10-07T19:23:10.327Z"
-    },
-    {
-      "id": "6336",
-      "title": "posterboy",
-      "description": "this is a story of a poster boy ",
-      "author": "solomon chokor",
-      "tags": [
-        "test"
-      ],
-      "content": "{\"type\":\"doc\",\"content\":[{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"}],\"text\":\"dckldfjklcvjkldvjkljvdlkvjlkvd\"}]},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"}},{\"type\":\"paragraph\",\"attrs\":{\"textAlign\":\"left\"},\"content\":[{\"type\":\"text\",\"marks\":[{\"type\":\"bold\"},{\"type\":\"underline\"}],\"text\":\"dkkldvldvkdvjlkdvjlkdvjkldvdklvjjkldvldvjkkldvj\"}]}]}",
-      "createdAt": "2025-02-06T16:42:17.079Z",
-      "imgUrl": "https://picsum.photos/id/37/800/720"
     }
   ]
 }
